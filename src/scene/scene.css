@@ -1,0 +1,34 @@
+.stage {
+  position: fixed;
+  inset: 0;
+  background: #050203;
+}
+.stage canvas {
+  display: block;
+  outline: none;
+}
+.labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  white-space: nowrap;
+  font: 600 10px/1 var(--font-ui, system-ui, sans-serif);
+  letter-spacing: 0.18em;
+  color: rgba(255, 236, 200, 0.82);
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(20, 8, 10, 0.55);
+  border: 1px solid rgba(201, 162, 74, 0.35);
+  backdrop-filter: blur(3px);
+  will-change: transform, opacity;
+}
+.label--scena {
+  color: rgba(255, 245, 225, 0.9);
+}
